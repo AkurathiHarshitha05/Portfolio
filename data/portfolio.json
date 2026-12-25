@@ -1,0 +1,36 @@
+{
+  "lastUpdated": "2026-12-25",
+  "identity": {
+    "name": "Akurathi Harshitha",
+    "logo": "Akurathi Harshitha",
+    "role": "AI Engineer",
+    "valueProposition": "B.Tech Information Technology student at Dhanekula Institute of Engineering and Technology, targeting AI Engineer roles.",
+    "availability": "",
+    "location": "",
+    "photo": "assets/photo.jpg",
+    "resume": ""
+  },
+  "contact": {
+    "email": "akurathiharshitha4@gmail.com",
+    "github": "https://github.com/AkurathiHarshitha05",
+    "linkedin": "https://www.linkedin.com/in/harshitha-akurathi-415171370",
+    "formspree": ""
+  },
+  "githubRepos": { "username": "AkurathiHarshitha05", "count": 6, "exclude": ["Portfolio"] },
+  "projects": [],
+  "about": [
+    "I am pursuing a B.Tech in Information Technology at Dhanekula Institute of Engineering and Technology.",
+    "I completed the 8-week AI-ML Virtual Internship through AICTE-EduSkills (April to June 2026)."
+  ],
+  "skills": [],
+  "capstone": null,
+  "training": null,
+  "education": [
+    { "degree": "B.Tech, Information Technology", "institution": "Dhanekula Institute of Engineering and Technology", "year": "", "score": "" }
+  ],
+  "certifications": [
+    { "name": "AI-ML Virtual Internship (8 weeks)", "issuer": "AICTE-EduSkills, supported by Google for Developers / India Edu Program", "date": "April to June 2026", "url": "" }
+  ],
+  "achievements": [],
+  "blog": []
+}
